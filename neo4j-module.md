@@ -1,7 +1,10 @@
 neo4j module
 
 ## General description
-![](https://i.imgur.com/PcPb0If.png)
+
+FLIXBUS
+SCRAPER   <------->  **neo4j module**  <--------> graph db
+module
 
 *(written in python)*
 
