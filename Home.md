@@ -14,7 +14,7 @@ including **USA**, **Brasil** and **Europe**.
 
 ## General structure
 
-<iframe frameborder="0" style="width:100%;height:466px;" src="https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=farecito.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1mpCtIS0_v_2Rhj1JRIeWUvrsCU9J8h38%26export%3Ddownload"></iframe>
+<iframe src="https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=farecito.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1mpCtIS0_v_2Rhj1JRIeWUvrsCU9J8h38%26export%3Ddownload"></iframe>
 
 ## Features
 - It scraps data from [flixbus.com](https://www.flixbus.com/bus-routes),
